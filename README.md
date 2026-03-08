@@ -6,11 +6,11 @@
 ## Team Members
 | Name | ID | Email |
 |------|-----|-------|
-| Beyza Erdogan | 0076426 | berdogan20@ku.edu.tr |
-| Arda Berke Buktel | 0079392 | abuktel21@ku.edu.tr |
-| Fatmanur Akdeniz | 0080047 | fakdeniz21@ku.edu.tr |
-| Ulvi Rajabov | 0082383 | urajabov22@ku.edu.tr |
-| Beyza Zulal Goren | 0079781 | bgoren21@ku.edu.tr |
+| Beyza Erdogan |  | berdogan20@ku.edu.tr |
+| Arda Berke Buktel |  | abuktel21@ku.edu.tr |
+| Fatmanur Akdeniz |  | fakdeniz21@ku.edu.tr |
+| Ulvi Rajabov |  | urajabov22@ku.edu.tr |
+| Beyza Zulal Goren |  | bgoren21@ku.edu.tr |
 
 **Academic Supervisor:** Mehmet Gonen
 
