@@ -1,0 +1,27 @@
+IATA_CODE,NAME,COUNTRY,TYPE,MIN_TAT_DOMESTIC,MIN_TAT_INTERNATIONAL
+AYT,Antalya,TR,hub,30,50
+IST,Istanbul,TR,major,30,50
+SAW,Sabiha Gokcen,TR,major,30,50
+ADB,Izmir,TR,major,30,50
+ESB,Ankara,TR,domestic,30,50
+ADA,Adana,TR,domestic,30,50
+GZT,Gaziantep,TR,domestic,30,50
+DLM,Dalaman,TR,domestic,30,50
+BJV,Bodrum,TR,domestic,30,50
+TZX,Trabzon,TR,domestic,30,50
+BER,Berlin,DE,international,30,50
+DUS,Dusseldorf,DE,international,30,50
+FRA,Frankfurt,DE,international,30,50
+MUC,Munich,DE,international,30,50
+HAM,Hamburg,DE,international,30,50
+STR,Stuttgart,DE,international,30,50
+CGN,Cologne,DE,international,30,50
+HAJ,Hannover,DE,international,30,50
+NUE,Nuremberg,DE,international,30,50
+VIE,Vienna,AT,international,30,50
+ZRH,Zurich,CH,international,30,50
+AMS,Amsterdam,NL,international,30,50
+BRU,Brussels,BE,international,30,50
+CDG,Paris CDG,FR,international,30,50
+LHR,London Heathrow,GB,international,30,50
+MAN,Manchester,GB,international,30,50

@@ -1,0 +1,15 @@
+DELAY_CODE,DESCRIPTION,CATEGORY,BASE_PROBABILITY,COST_PER_MINUTE_EUR
+00,No delay,none,0.7,0.0
+11,Late check-in,passenger,0.03,5.3
+12,Late boarding,passenger,0.04,5.3
+13,Pax discrepancy,passenger,0.02,5.3
+21,Cargo documentation,cargo,0.01,5.3
+31,Aircraft defect,technical,0.02,5.3
+32,Scheduled maintenance,technical,0.01,5.3
+35,Cleaning,ground,0.04,5.3
+36,Fueling,ground,0.02,5.3
+37,Catering,ground,0.03,5.3
+41,Load sheet,ground,0.01,5.3
+81,ATC restriction,atc,0.03,5.3
+82,ATC capacity,atc,0.02,5.3
+93,Reactionary - rotation,reactionary,0.02,5.3
